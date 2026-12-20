@@ -1,0 +1,12 @@
+.env
+.env.*
+*.local.*
+*.credentials.*
+*.key
+*.pem
+submit-token.txt
+*.dashub.json
+DASHub-Upload.ps1
+__pycache__/
+.DS_Store
+Thumbs.db
